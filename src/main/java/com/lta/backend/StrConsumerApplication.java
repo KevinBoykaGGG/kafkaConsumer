@@ -1,4 +1,4 @@
-package com.lta.backend.str_consumer;
+package com.lta.backend;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;

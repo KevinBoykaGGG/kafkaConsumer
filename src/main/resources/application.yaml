@@ -1,3 +1,7 @@
+server:
+  port: 8100
 spring:
-  application:
-    name: str-consumer
+  kafka:
+    consumer:
+      bootstrap-servers: localhost:9092
+
